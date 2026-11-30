@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.5.1 - 2026-11-30
+
+### Fixes
+
+- Fix empty extra brackets
+
 ## v0.5.0 - 2025-12-30
 
 ### Features

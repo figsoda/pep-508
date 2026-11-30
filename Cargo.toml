@@ -1,6 +1,6 @@
 [package]
 name = "pep-508"
-version = "0.5.0"
+version = "0.5.1"
 authors = ["figsoda <figsoda@pm.me>"]
 edition = "2024"
 description = "Python dependency parser for PEP 508"
@@ -16,4 +16,4 @@ categories = ["parser-implementations"]
 chumsky = "=1.0.0-alpha.8"
 
 [dev-dependencies]
-insta = "1.45.1"
+insta = "1.49.0"
