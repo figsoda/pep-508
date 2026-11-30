@@ -7,9 +7,12 @@ fn basic() {
     assert_debug_snapshot!(parse("beautifulsoup4"));
     assert_debug_snapshot!(parse("Click>=7.0"));
     assert_debug_snapshot!(parse("tomli;python_version<'3.11'"));
+    assert_debug_snapshot!(parse("cryptography[]"));
 
     assert!(parse("").is_err());
-    assert!(parse("# comment").is_err())
+    assert!(parse("# comment").is_err());
+    assert!(parse("name[,]").is_err());
+    assert!(parse("name[foo,]").is_err());
 }
 
 // tests from the PEP
