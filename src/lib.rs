@@ -186,7 +186,6 @@ pub fn parser<'a, E: Error<'a, &'a str> + 'a>()
         ident
             .then_ignore(ws)
             .separated_by(just(',').ignore_then(ws))
-            .at_least(1)
             .collect()
             .delimited_by(just('[').ignore_then(ws), just(']'))
             .then_ignore(ws)
